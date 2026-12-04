@@ -1,0 +1,56 @@
+{
+  "completed_utc": "2026-12-03T08:12:50.931001+00:00",
+  "student_model": "Qwen/Qwen3-VL-2B-Instruct",
+  "teacher_model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "training_samples": 450,
+  "validation_samples": 50,
+  "epochs": 2,
+  "global_optimizer_steps": 226,
+  "gradient_accumulation": 4,
+  "lora_learning_rate": 0.0001,
+  "projector_learning_rate": 0.0002,
+  "feature_loss_weight": 1.0,
+  "lm_loss_weight": 0.1,
+  "best_validation_loss": 0.2367670702934265,
+  "total_training_seconds": 1831.0838046073914,
+  "training_history": [
+    {
+      "epoch": 1,
+      "global_step": 113,
+      "train": {
+        "total_loss": 0.5667243208487829,
+        "feature_loss": 0.48532812555631,
+        "lm_loss": 0.8139619300762813
+      },
+      "validation": {
+        "total_loss": 0.2712691032886505,
+        "feature_loss": 0.20099518805742264,
+        "lm_loss": 0.7027391308546066
+      },
+      "epoch_seconds": 941.5196001529694,
+      "learning_rates": [
+        5.401399203423606e-05,
+        0.00010802798406847212
+      ]
+    },
+    {
+      "epoch": 2,
+      "global_step": 226,
+      "train": {
+        "total_loss": 0.24378945628801982,
+        "feature_loss": 0.18362430314222972,
+        "lm_loss": 0.6016515183448792
+      },
+      "validation": {
+        "total_loss": 0.2367670702934265,
+        "feature_loss": 0.17501058667898178,
+        "lm_loss": 0.6175648286938668
+      },
+      "epoch_seconds": 888.4856400489807,
+      "learning_rates": [
+        0.0,
+        0.0
+      ]
+    }
+  ]
+}
