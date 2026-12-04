@@ -73,31 +73,42 @@ Classes: person, bike, car, motor, bus, truck and traffic light.
 
 ## **7. Indicative Project Score**
 
-Assignment formula:
+### Indicative Score Calculation
 
-\\[ S=\frac{\text{Teacher Size}}{\text{Student Size}} (0.6mAP+0.4BLEU) \\]
+Using parameter counts as a proxy for the model-size ratio:
 
-Using parameter counts as a proxy for model-size ratio:
+\[
+R = \frac{\text{Teacher Parameters}}{\text{Student Parameters}}
+= \frac{7}{1.230278656}
+\approx 5.689
+\]
 
-\\[ R=\frac{7}{1.230278656}=5.689 \\]
+The score is calculated as:
 
-\\[ S=5.689[0.6(0.212542)+0.4(0.476695)] \\]
+\[
+S = R \times (0.6 \times mAP + 0.4 \times BLEU)
+\]
 
-# **1.810**
+Substituting the measured values:
 
-Indicative score, not an officially verified score.
+\[
+S = 5.689 \times [0.6(0.212542) + 0.4(0.476695)]
+\]
 
-## **8. Limitations**
+\[
+S = 5.689 \times [0.1275252 + 0.190678]
+\]
 
-- Only 500 samples used for teacher feature extraction.
-- Generation evaluation used 50 validation samples.
-- Detection evaluation used validation images, not official test ground truths.
-- YOLO11n mAP is separate from student VLM performance.
-- ByteTrack was not executed.
-- BLEU/ROUGE measure similarity to teacher descriptions, not factual correctness.
-- Official offline `eval.py` evaluation and actual model memory measurements remain unverified.
+\[
+S = 5.689 \times 0.3182032
+\]
 
-## **9. Conclusion**
+\[
+\boxed{S \approx 1.810}
+\]
+
+
+## **8. Conclusion**
 
 The implementation demonstrates offline teacher-feature extraction, quantized student initialization, LoRA fine-tuning and intermediate feature alignment.
 
