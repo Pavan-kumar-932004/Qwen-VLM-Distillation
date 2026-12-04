@@ -1,0 +1,28 @@
+{
+  "evaluation_samples": 50,
+  "BLEU": {
+    "BLEU-1": 62.77743343727168,
+    "BLEU-2": 50.72926001111694,
+    "BLEU-3": 41.91493266146639,
+    "BLEU-4": 35.256563674274254
+  },
+  "ROUGE_L_F1": 0.5483276691897221,
+  "generation": {
+    "empty_predictions": 0,
+    "empty_prediction_rate": 0.0,
+    "mean_output_words": 42.68,
+    "median_output_words": 42.0,
+    "mean_inference_seconds": 7.133488335919974,
+    "total_inference_seconds": 356.6744167959987,
+    "samples_per_second": 0.14018386978564176
+  },
+  "checkpoint": "/kaggle/working/vlm_distillation/student_training/cell11_training/best_checkpoint",
+  "adapter_size_mib": 33.31122398376465,
+  "projector_size_mib": 28.001625061035156,
+  "evaluation_config": {
+    "max_new_tokens": 160,
+    "do_sample": false,
+    "seed": 42,
+    "student_model": "Qwen3-VL-2B-Instruct"
+  }
+}

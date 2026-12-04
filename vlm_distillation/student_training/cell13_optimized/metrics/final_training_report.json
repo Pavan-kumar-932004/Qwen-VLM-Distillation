@@ -1,0 +1,111 @@
+{
+  "experiment": "Cell 13 optimized distillation",
+  "student_model": "Qwen/Qwen3-VL-2B-Instruct",
+  "teacher_model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "training_samples": 450,
+  "validation_samples": 50,
+  "epochs": 2,
+  "optimizer": "AdamW",
+  "scheduler": "Linear warmup + cosine decay",
+  "gradient_accumulation": 4,
+  "feature_layers": [
+    7,
+    14,
+    21,
+    28
+  ],
+  "contrastive_temperature": 0.07,
+  "contrastive_weight": 0.2,
+  "adaptive_weighting": "GradNorm-style inverse gradient norm balancing",
+  "best_validation_loss": 0.42714643630385396,
+  "total_optimizer_steps": 226,
+  "training_seconds": 1779.931620836258,
+  "training_minutes": 29.66552701393763,
+  "adapter_size_mib": 66.61725234985352,
+  "projector_size_mib": 28.001625061035156,
+  "combined_size_mib": 94.61887741088867,
+  "training_history": [
+    {
+      "epoch": 1,
+      "active_layers": [
+        7,
+        14
+      ],
+      "progressive_feature_weight": 0.5,
+      "global_step": 113,
+      "train": {
+        "total_loss": 0.2599216177728441,
+        "feature_loss": 0.41055439866251414,
+        "cosine_loss": 0.17133157942030164,
+        "contrastive_loss": 1.1961140796873304,
+        "lm_loss": 0.5464441756076283,
+        "feature_weight": 0.5,
+        "lm_weight": 0.10000000000000082,
+        "feature_grad_norm": 0.0,
+        "lm_grad_norm": 0.0
+      },
+      "validation": {
+        "lm_loss": 0.5813664507865905,
+        "cosine_loss": 0.1968146124482155,
+        "contrastive_loss": 1.3459953379631042,
+        "feature_loss": 0.4660136830806732,
+        "baseline_comparable_loss": 0.25495125752687453,
+        "optimized_validation_loss": 0.5241503281593323,
+        "samples": 50,
+        "epoch": 1
+      },
+      "epoch_seconds": 887.6501474380493,
+      "learning_rates": [
+        5.401399203423606e-05,
+        0.00010802798406847212
+      ],
+      "adaptive_weights": {
+        "feature": 1.0,
+        "lm": 1.0
+      }
+    },
+    {
+      "epoch": 2,
+      "active_layers": [
+        7,
+        14,
+        21,
+        28
+      ],
+      "progressive_feature_weight": 1.0,
+      "global_step": 226,
+      "train": {
+        "total_loss": 0.4389277822441525,
+        "feature_loss": 0.3943543767929077,
+        "cosine_loss": 0.17280394282605913,
+        "contrastive_loss": 1.107752149105072,
+        "lm_loss": 0.4457340536846055,
+        "feature_weight": 1.0,
+        "lm_weight": 0.10000000000000082,
+        "feature_grad_norm": 0.0,
+        "lm_grad_norm": 0.0
+      },
+      "validation": {
+        "lm_loss": 0.573203155696392,
+        "cosine_loss": 0.16501252472400665,
+        "contrastive_loss": 1.0240679609775543,
+        "feature_loss": 0.3698261207342148,
+        "baseline_comparable_loss": 0.22233284029364586,
+        "optimized_validation_loss": 0.42714643630385396,
+        "samples": 50,
+        "epoch": 2
+      },
+      "epoch_seconds": 891.0394332408905,
+      "learning_rates": [
+        0.0,
+        0.0
+      ],
+      "adaptive_weights": {
+        "feature": 1.0,
+        "lm": 1.0
+      }
+    }
+  ],
+  "baseline_cell11_validation_loss": 0.2367670702934265,
+  "best_checkpoint": "/kaggle/working/vlm_distillation/student_training/cell13_optimized/best_checkpoint"
+}

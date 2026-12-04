@@ -1,0 +1,19 @@
+{
+  "epoch": 2,
+  "global_step": 226,
+  "train": {
+    "total_loss": 0.24378945628801982,
+    "feature_loss": 0.18362430314222972,
+    "lm_loss": 0.6016515183448792
+  },
+  "validation": {
+    "total_loss": 0.2367670702934265,
+    "feature_loss": 0.17501058667898178,
+    "lm_loss": 0.6175648286938668
+  },
+  "epoch_seconds": 888.4856400489807,
+  "learning_rates": [
+    0.0,
+    0.0
+  ]
+}

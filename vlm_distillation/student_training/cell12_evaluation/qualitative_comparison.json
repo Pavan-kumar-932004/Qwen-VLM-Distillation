@@ -1,0 +1,252 @@
+[
+  {
+    "sample_id": "00d5edb9-f0077df3",
+    "teacher_reference": "Scene: Urban highway with multi-lane road and buildings on both sides.\nRoad users: Cars and trucks visible in the distance.\nSpatial relations: Vehicles are moving forward, with a bridge structure on the left side.\nTraffic context: Clear weather, no apparent congestion, and no visible traffic signs or lights.",
+    "student_prediction": "Scene: Urban highway with multiple lanes and buildings on both sides.\nRoad users: Cars driving in the middle lanes.\nSpatial relations: Vehicles are positioned in their respective lanes, with some cars further ahead.\nTraffic context: Clear road conditions, no immediate congestion or accidents observed."
+  },
+  {
+    "sample_id": "01ff4acd-abd98a91",
+    "teacher_reference": "Scene: Evening urban street with traffic lights and buildings.\nRoad users: Cars and a bus.\nSpatial relations: Cars are in the middle lanes, bus is on the right side.\nTraffic context: Traffic appears to be moving, with some vehicles stopped at a red light.",
+    "student_prediction": "Scene: Urban street at dusk with vehicles stopped at a red light.\nRoad users: Cars and a bus.\nSpatial relations: Vehicles are in lanes, with a bus on the right side of the image.\nTraffic context: Traffic is stationary due to the red light signal."
+  },
+  {
+    "sample_id": "007da0eb-e1f588e8",
+    "teacher_reference": "Scene: Suburban street with houses and trees.\nRoad users: Two cars driving on the road.\nSpatial relations: Cars are in the middle of the road; houses are on both sides.\nTraffic context: Clear road conditions, no visible traffic signs or lights.",
+    "student_prediction": "Scene: Suburban street with gas station on right.\nRoad users: Cars and trucks.\nSpatial relations: Two lanes of traffic, one-way direction, gas station on right.\nTraffic context: Clear road conditions, no congestion observed."
+  },
+  {
+    "sample_id": "00690c26-e4bbbd72",
+    "teacher_reference": "Scene: Airport parking lot with vehicles and pedestrians.\nRoad users: Cars, trucks, and people.\nSpatial relations: Vehicles are parked or moving in designated areas near the terminal building.\nTraffic context: Wet pavement suggests recent rain, and traffic signs indicate directions for vehicles and pedestrians.",
+    "student_prediction": "Scene: Airport terminal with wet pavement and vehicles waiting at a stop.\nRoad users: Cars and pedestrians near the terminal.\nSpatial relations: Vehicles are in lanes marked for parking, with some cars stopped at a crosswalk.\nTraffic context: Traffic appears to be stationary due to congestion or potential delays."
+  },
+  {
+    "sample_id": "0252f2b5-741ac12c",
+    "teacher_reference": "Scene: Urban street with traffic lights and buildings on both sides.\nRoad users: Cars and trucks are present, some moving.\nSpatial relations: Traffic lights hang above the road, cars are in the middle lanes.\nTraffic context: Green lights indicate vehicles can proceed.",
+    "student_prediction": "Scene: Urban intersection with multiple cars and trucks.\nRoad users: Cars, trucks, and pedestrians.\nSpatial relations: Vehicles are in lanes, some are stopped at a green light.\nTraffic context: Green light for vehicles, indicating they can proceed."
+  },
+  {
+    "sample_id": "00d77344-9fe25620",
+    "teacher_reference": "Scene: Urban street with tall buildings in the background.\nRoad users: Cars and trucks.\nSpatial relations: Vehicles are in traffic, some are stopped at a red light.\nTraffic context: Congested traffic on a multi-lane road.",
+    "student_prediction": "Scene: Urban street with multiple vehicles in traffic.\nRoad users: Cars and trucks.\nSpatial relations: Vehicles are stopped at a red light; buildings line both sides of the street.\nTraffic context: Traffic appears to be moving slowly due to congestion."
+  },
+  {
+    "sample_id": "026e1e49-771df1d9",
+    "teacher_reference": "Scene: Urban street with mixed traffic and pedestrians.\nRoad users: Cars, pedestrians.\nSpatial relations: Cars in lanes, pedestrians on sidewalks.\nTraffic context: Clear road conditions, no congestion.",
+    "student_prediction": "Scene: Urban street with multi-story buildings on both sides.\nRoad users: Cars parked along the curb; pedestrians walking on sidewalks.\nSpatial relations: Cars are in lanes, pedestrians are near sidewalks; buildings line the street.\nTraffic context: No active traffic, calm environment."
+  },
+  {
+    "sample_id": "01cde341-bde786dc",
+    "teacher_reference": "Scene: Urban street with multiple cars parked on both sides.\nRoad users: Cars, pedestrians.\nSpatial relations: Cars are parked along the sides of the street; some vehicles are moving in the middle lanes.\nTraffic context: Traffic appears to be light, with no congestion observed.",
+    "student_prediction": "Scene: Urban street with parked cars on both sides.\nRoad users: Cars driving in the middle lanes.\nSpatial relations: Two-way street with multiple lanes of traffic.\nTraffic context: Traffic appears to be moving slowly due to congestion."
+  },
+  {
+    "sample_id": "006a4209-286a5664",
+    "teacher_reference": "Scene: Urban street with multiple cars parked on both sides.\nRoad users: Cars and pedestrians.\nSpatial relations: Cars are parked along the sides of the street, with a few moving vehicles in the center.\nTraffic context: Light traffic flow, no congestion observed.",
+    "student_prediction": "Scene: Urban street with parked cars on both sides.\nRoad users: Cars parked along the street.\nSpatial relations: Cars are parked in designated parking spaces, with some vehicles moving in the middle lanes.\nTraffic context: No active traffic flow; vehicles appear to be stationary."
+  },
+  {
+    "sample_id": "02133057-fc70cc0e",
+    "teacher_reference": "Scene: Urban street with parked cars on both sides.\nRoad users: Numerous parked cars along the street.\nSpatial relations: Cars are aligned in rows, trees line the right side, buildings flank both sides.\nTraffic context: No moving vehicles, calm residential area.",
+    "student_prediction": "Scene: Urban street with parked cars on both sides.\nRoad users: Cars parked along the street.\nSpatial relations: Cars are parked in designated parking spaces, with some vehicles partially obscured by trees.\nTraffic context: No active traffic, calm environment."
+  },
+  {
+    "sample_id": "01ff2210-403e7e0f",
+    "teacher_reference": "Scene: Road under construction with barriers on both sides.\nRoad users: No vehicles or pedestrians visible.\nSpatial relations: Left side has wooden barriers, right side has stone barriers and trees.\nTraffic context: Single lane for vehicles, construction zone, no traffic flow detected.",
+    "student_prediction": "Scene: Urban construction site with elevated structures and trees lining the sides.\nRoad users: No vehicles or pedestrians visible.\nSpatial relations: Two-way road with red barriers on both sides; trees line the right side of the road.\nTraffic context: Construction zone indicated by red barriers and signs."
+  },
+  {
+    "sample_id": "00054602-3bf57337",
+    "teacher_reference": "Scene: Suburban residential street with houses on both sides.\nRoad users: Cars driving on the road.\nSpatial relations: Cars are in the middle-right of the image, with houses and trees lining the street.\nTraffic context: Cars are moving in a single direction, likely in a residential neighborhood.",
+    "student_prediction": "Scene: Residential street with houses on both sides.\nRoad users: Cars parked along the street.\nSpatial relations: Cars are parked in front of houses; trees line the sidewalk.\nTraffic context: No active traffic, calm residential neighborhood."
+  },
+  {
+    "sample_id": "02494b7b-079febf8",
+    "teacher_reference": "Scene: Two-lane road with trees on both sides, clear sky above.\nRoad users: Cars in the distance.\nSpatial relations: Cars are further ahead, road curves to the right.\nTraffic context: No immediate traffic lights or signs visible; road appears clear for driving.",
+    "student_prediction": "Scene: Two-lane road with trees on both sides.\nRoad users: Cars in the distance.\nSpatial relations: Cars are on the right side of the road; trees line the left side.\nTraffic context: No immediate traffic lights or signs visible; vehicles appear to be moving slowly."
+  },
+  {
+    "sample_id": "02188a44-65ad27f3",
+    "teacher_reference": "Scene: Urban street with multiple cars parked on both sides.\nRoad users: Cars driving and parked along the street.\nSpatial relations: Vehicles are in various lanes, with some parked on the right side.\nTraffic context: Traffic appears to be moving smoothly, with no congestion.",
+    "student_prediction": "Scene: Urban street with parked cars on both sides.\nRoad users: Cars parked along the street.\nSpatial relations: Vehicles are in lanes, with some cars stopped at intersections.\nTraffic context: Clear road conditions, no immediate congestion."
+  },
+  {
+    "sample_id": "00a2e3ca-62992459",
+    "teacher_reference": "Scene: Highway with multiple lanes and traffic signs indicating exits.\nRoad users: Cars in various lanes, including a black sedan in the middle lane.\nSpatial relations: Vehicles are spread across different lanes, with some cars closer to the camera than others.\nTraffic context: Moderate traffic flow, no congestion observed, vehicles moving in the same direction.",
+    "student_prediction": "Scene: Highway with multiple lanes and overpass signs.\nRoad users: Cars in various lanes.\nSpatial relations: Vehicles are spread across different lanes, with some cars closer to the camera than others.\nTraffic context: Traffic appears to be moving slowly due to congestion."
+  },
+  {
+    "sample_id": "018bf09d-cd788942",
+    "teacher_reference": "Scene: Urban highway with multiple lanes and buildings on both sides.\nRoad users: No visible vehicles or pedestrians.\nSpatial relations: Two lanes in each direction separated by a double yellow line; trees line the left side of the road.\nTraffic context: Clear road conditions, no immediate traffic signals or signs visible.",
+    "student_prediction": "Scene: Urban street with two-way lanes and buildings on both sides.\nRoad users: Cars in the distance.\nSpatial relations: Two lanes of traffic, one on each side of the image.\nTraffic context: Clear road conditions, no immediate congestion."
+  },
+  {
+    "sample_id": "011ad6b2-1dfff443",
+    "teacher_reference": "Scene: Urban street intersection with clear blue sky.\nRoad users: Pedestrians crossing at crosswalks.\nSpatial relations: Cars parked along both sides of the street; buildings line the sidewalks.\nTraffic context: Green traffic lights for vehicles; pedestrians have the right of way.",
+    "student_prediction": "Scene: Urban street intersection with two-way traffic lights.\nRoad users: Pedestrians crossing at a crosswalk.\nSpatial relations: Buildings on both sides of the street; cars parked along the left side.\nTraffic context: Green light for vehicles, pedestrians waiting at the crosswalk."
+  },
+  {
+    "sample_id": "007eddfc-f8a80310",
+    "teacher_reference": "Scene: Evening road with light snow on the ground.\nRoad users: Car in middle-left, car in middle-center.\nSpatial relations: Two-lane road with clear markings; cars positioned in different lanes.\nTraffic context: No traffic lights visible; road appears clear for driving.",
+    "student_prediction": "Scene: Urban highway at dusk with snow on both sides.\nRoad users: Cars driving in the middle lanes.\nSpatial relations: Two-way road with multiple lanes; snow piled along the right side.\nTraffic context: Clear road conditions, no immediate obstacles or accidents observed."
+  },
+  {
+    "sample_id": "010526ea-98dc9803",
+    "teacher_reference": "Scene: Urban street with palm trees lining both sides.\nRoad users: Cars parked along the sides of the street.\nSpatial relations: Cars are parked in designated parking spaces on either side of the road.\nTraffic context: No vehicles are moving; the scene appears to be stationary.",
+    "student_prediction": "Scene: Urban street with palm trees lining both sides.\nRoad users: Cars parked along the street.\nSpatial relations: Cars are parked in rows on either side of the road.\nTraffic context: No active traffic, calm environment."
+  },
+  {
+    "sample_id": "02740cb3-7fd9b733",
+    "teacher_reference": "Scene: Urban street with parked cars on both sides.\nRoad users: Cars parked along the street.\nSpatial relations: Cars are parked in designated parking spaces.\nTraffic context: No vehicles are moving; the street appears to be stationary.",
+    "student_prediction": "Scene: Urban street with parked cars on both sides.\nRoad users: Cars parked along the street.\nSpatial relations: Cars are parked in designated parking spaces; some are partially obstructing the view of the street.\nTraffic context: No active traffic flow; vehicles appear to be stationary."
+  },
+  {
+    "sample_id": "01ce3717-4aa554ab",
+    "teacher_reference": "Scene: Urban street with buildings, parked cars, and a sidewalk.\nRoad users: Cars parked along the street.\nSpatial relations: Cars are parked on the left side of the image; a sidewalk separates the street from the buildings.\nTraffic context: No active traffic, no pedestrians visible.",
+    "student_prediction": "Scene: Urban street with storefronts including a 'Law Office' and 'La Vina Italian Restaurant & Bar'.\nRoad users: Cars parked along the street.\nSpatial relations: Cars are parked in front of the restaurant; buildings line both sides of the street.\nTraffic context: No active traffic, calm environment."
+  },
+  {
+    "sample_id": "01a4deab-ece02859",
+    "teacher_reference": "Scene: Urban residential street with mixed housing types and parked vehicles.\nRoad users: Cars and a truck are present on the road.\nSpatial relations: Cars are parked along both sides of the street, with a pedestrian crosswalk in the foreground.\nTraffic context: The road appears to be a two-way street with no immediate traffic signals visible in the frame.",
+    "student_prediction": "Scene: Urban residential street with multi-story buildings on both sides.\nRoad users: Cars parked along the street, some moving in the background.\nSpatial relations: Two lanes of traffic, crosswalks marked, buildings lining the street.\nTraffic context: Clear road conditions, no immediate congestion or accidents observed."
+  },
+  {
+    "sample_id": "01dc1bbe-8919b3d8",
+    "teacher_reference": "Scene: Urban street with a Target store on the right.\nRoad users: A white vehicle is driving away in the middle of the road.\nSpatial relations: Trees line both sides of the road, and the Target store is prominently displayed on the right side.\nTraffic context: The road appears to be one-way, with the vehicle moving away from the camera.",
+    "student_prediction": "Scene: Urban street with trees lining both sides.\nRoad users: A white van is driving away on the right side of the road.\nSpatial relations: The van is positioned in the middle of the road, with trees on either side. The building on the right has a large red Target sign.\nTraffic context: The road appears to be one-way, with no visible traffic lights or signs indicating direction."
+  },
+  {
+    "sample_id": "007aeb45-56d1aed9",
+    "teacher_reference": "Scene: Urban street with mixed traffic and pedestrians.\nRoad users: Cars, trucks, and a cyclist.\nSpatial relations: Cars are in lanes, a truck is turning right, and a cyclist is crossing the intersection.\nTraffic context: Traffic appears to be moving smoothly, with no immediate congestion.",
+    "student_prediction": "Scene: Urban street with multi-story buildings on both sides.\nRoad users: Cars parked along the left side; FedEx truck in the middle.\nSpatial relations: Cars are parked in designated parking spaces; FedEx truck is driving down the street.\nTraffic context: No active traffic flow; vehicles appear to be stationary or moving slowly."
+  },
+  {
+    "sample_id": "01746216-f3e9e455",
+    "teacher_reference": "Scene: Urban intersection with multiple lanes and pedestrian crossing.\nRoad users: Cars, buses, pedestrians.\nSpatial relations: Vehicles on left, pedestrians on right, traffic lights above.\nTraffic context: Green light for vehicles, red light for pedestrians.",
+    "student_prediction": "Scene: Urban intersection with multiple lanes and pedestrians.\nRoad users: Cars, buses, pedestrians.\nSpatial relations: Vehicles in lanes, pedestrians on sidewalks, traffic lights above.\nTraffic context: Green light for vehicles, red for pedestrians."
+  },
+  {
+    "sample_id": "00091078-cedbfea7",
+    "teacher_reference": "Scene: Urban street with snow on the ground.\nRoad users: Cars, van, bus.\nSpatial relations: Bus in middle-right, cars in lower-center, van in middle-left.\nTraffic context: Traffic appears to be stopped due to congestion.",
+    "student_prediction": "Scene: Urban street with multiple vehicles and buildings in the background.\nRoad users: Cars, trucks, and a bus.\nSpatial relations: Vehicles are stopped at a red light; cars are in lanes, buses are on the right side.\nTraffic context: Traffic appears to be congested due to a stoplight signal."
+  },
+  {
+    "sample_id": "019588c0-aa3dbd00",
+    "teacher_reference": "Scene: Suburban street with parked cars on both sides.\nRoad users: Cars parked along the street.\nSpatial relations: Cars are parked in lanes, with some vehicles moving in the background.\nTraffic context: Traffic appears to be light, with no congestion observed.",
+    "student_prediction": "Scene: Residential street with parked cars on both sides.\nRoad users: Cars parked along the street.\nSpatial relations: Two lanes of traffic, one-way direction, trees lining the street.\nTraffic context: No active traffic, calm residential area."
+  },
+  {
+    "sample_id": "013ae324-a2d71df4",
+    "teacher_reference": "Scene: Urban intersection with cars stopped at a green light.\nRoad users: Cars waiting at the intersection.\nSpatial relations: Cars positioned in lanes, traffic lights above, crosswalks visible.\nTraffic context: Traffic is stationary, likely due to a stoplight signal.",
+    "student_prediction": "Scene: Urban intersection with cars waiting at a green light.\nRoad users: Cars waiting at the intersection.\nSpatial relations: Cars are in lanes, with some vehicles on the left and others on the right.\nTraffic context: Green light for vehicles, indicating they can proceed."
+  },
+  {
+    "sample_id": "00825605-9dcec7d0",
+    "teacher_reference": "Scene: Under a bridge with a tunnel entrance.\nRoad users: A black sedan in the foreground, a white car further ahead.\nSpatial relations: The sedan is on the right side of the road, the white car is in the middle.\nTraffic context: The road appears to be a multi-lane highway with a tunnel ahead.",
+    "student_prediction": "Scene: Urban tunnel with multiple lanes of traffic.\nRoad users: Cars and trucks in various lanes.\nSpatial relations: Vehicles are positioned in different lanes, some moving forward, others stationary.\nTraffic context: Traffic appears to be moving smoothly, with no congestion observed."
+  },
+  {
+    "sample_id": "007eddfc-bcaeb35b",
+    "teacher_reference": "Scene: Winter intersection with snow-covered roads and vehicles.\nRoad users: Cars waiting at a stop sign.\nSpatial relations: Vehicles positioned in lanes, stop sign at center, snow banks along edges.\nTraffic context: Intersection with multiple vehicles, no active traffic flow, winter conditions.",
+    "student_prediction": "Scene: Winter street with snow-covered ground and trees in background.\nRoad users: Cars parked on both sides of the street.\nSpatial relations: Vehicles are stopped at a stop sign; cars are aligned along the road.\nTraffic context: No active traffic flow; vehicles are stationary due to a stop signal."
+  },
+  {
+    "sample_id": "0033b19f-65613f7e",
+    "teacher_reference": "Scene: Multi-lane highway with moderate traffic under cloudy skies.\nRoad users: Cars in various lanes, some moving, others stationary.\nSpatial relations: Vehicles are spread across multiple lanes, with trees lining the sides of the road.\nTraffic context: Traffic appears to be flowing smoothly without congestion.",
+    "student_prediction": "Scene: Urban highway with multiple lanes of traffic.\nRoad users: Cars and trucks on the road.\nSpatial relations: Vehicles are in various lanes, some are stopped at a red light.\nTraffic context: Traffic appears to be moving slowly due to congestion."
+  },
+  {
+    "sample_id": "000d4f89-3bcbe37a",
+    "teacher_reference": "Scene: Urban street with palm trees and residential buildings.\nRoad users: Cars parked on the left side of the street.\nSpatial relations: Cars are in the middle and lower-center of the image; buildings are on both sides.\nTraffic context: No active traffic, calm environment.",
+    "student_prediction": "Scene: Urban street with palm trees and buildings on both sides.\nRoad users: Cars parked along the left side of the street.\nSpatial relations: Cars are parked near the curb; a van is driving down the middle of the street.\nTraffic context: No active traffic, calm environment."
+  },
+  {
+    "sample_id": "000e0252-8523a4a9",
+    "teacher_reference": "Scene: Urban intersection with multiple traffic lights and billboards.\nRoad users: None visible.\nSpatial relations: Two-way street with clear lane markings; traffic lights at intersections.\nTraffic context: Green light for oncoming traffic, red light for perpendicular direction.",
+    "student_prediction": "Scene: Urban intersection with multiple lanes and traffic lights.\nRoad users: Cars and pedestrians.\nSpatial relations: Vehicles in different lanes, some stopped at red lights.\nTraffic context: Green light for vehicles, no immediate congestion."
+  },
+  {
+    "sample_id": "010b0600-ae1f7be5",
+    "teacher_reference": "Scene: Urban street with concrete wall and snow pile.\nRoad users: No visible pedestrians or vehicles.\nSpatial relations: Stop sign at upper-right corner; one-way sign above it; snow pile on right side of road.\nTraffic context: Stop sign indicates mandatory stop; one-way sign restricts direction; no vehicles in sight.",
+    "student_prediction": "Scene: Urban street with a concrete wall on the left.\nRoad users: No pedestrians or vehicles visible.\nSpatial relations: Two-way stop sign at the intersection; all lanes appear to be one-way.\nTraffic context: One-way traffic restriction indicated by signs."
+  },
+  {
+    "sample_id": "018f06cd-834da3b3",
+    "teacher_reference": "Scene: Highway with multiple lanes and overcast sky.\nRoad users: Cars on the highway.\nSpatial relations: Vehicles are in the rightmost lane, heading towards Keith Ave exit.\nTraffic context: Hazmat vehicles must exit at this point due to tunnel restrictions.",
+    "student_prediction": "Scene: Highway with multiple lanes and overpass signs indicating directions to Fort McHenry Tunnel and Keith Ave.\nRoad users: Cars on the highway, including one in the middle-right lane.\nSpatial relations: Vehicles are positioned in various lanes, with some cars closer to the camera than others further down the road.\nTraffic context: Traffic appears to be moving smoothly, with no congestion observed."
+  },
+  {
+    "sample_id": "002e6895-442e6bc1",
+    "teacher_reference": "Scene: Industrial parking lot with a building and vehicles.\nRoad users: Cars and a truck.\nSpatial relations: Vehicles parked in front of the building; some cars are partially obscured by the vehicle in front.\nTraffic context: No traffic lights or signs visible; vehicles appear stationary.",
+    "student_prediction": "Scene: Parking lot with several cars and a building in the background.\nRoad users: Cars parked along the lot.\nSpatial relations: Vehicles are parked parallel to the building, with some spaces between them.\nTraffic context: No active traffic, calm parking lot environment."
+  },
+  {
+    "sample_id": "0168e22b-81d10cb6",
+    "teacher_reference": "Scene: Urban road at dusk with trees on both sides.\nRoad users: Cars parked on left side.\nSpatial relations: Two lanes of traffic, concrete barrier on right.\nTraffic context: No active traffic lights; cars ahead stopped.",
+    "student_prediction": "Scene: Urban street with parked cars on both sides.\nRoad users: Cars parked along the left side of the road.\nSpatial relations: Two lanes of traffic, one-way direction indicated by signs.\nTraffic context: No active traffic, calm environment."
+  },
+  {
+    "sample_id": "02514ff2-5fafa3bc",
+    "teacher_reference": "Scene: Highway with multiple lanes under a bridge.\nRoad users: Cars and a van.\nSpatial relations: Vehicles are in different lanes, some are moving forward, others are stationary.\nTraffic context: Light traffic flow, clear sky, no immediate congestion.",
+    "student_prediction": "Scene: Highway with multiple lanes and overpass.\nRoad users: Cars and trucks on the highway.\nSpatial relations: Vehicles are in various lanes, some moving forward, others stationary.\nTraffic context: Traffic appears to be moderate, with no congestion observed."
+  },
+  {
+    "sample_id": "028b5d16-af6a6275",
+    "teacher_reference": "Scene: Urban street with gas station and parked cars.\nRoad users: Cars parked at the gas station.\nSpatial relations: Cars are parked in front of the gas station, with some on the left side of the image.\nTraffic context: No active traffic, calm environment.",
+    "student_prediction": "Scene: Gas station with cars parked and a building in the background.\nRoad users: Cars parked at the gas station.\nSpatial relations: Cars are positioned near the gas pumps and buildings.\nTraffic context: No active traffic, calm environment."
+  },
+  {
+    "sample_id": "01b4e4b9-fc7a5264",
+    "teacher_reference": "Scene: Urban street with multiple vehicles and pedestrians.\nRoad users: Cars, trucks, and pedestrians.\nSpatial relations: Vehicles are in lanes, pedestrians are on sidewalks.\nTraffic context: Traffic appears to be moving, with some vehicles stopped at intersections.",
+    "student_prediction": "Scene: Urban street with multiple vehicles and pedestrians.\nRoad users: Cars, trucks, buses, and pedestrians.\nSpatial relations: Vehicles are in lanes, pedestrians on sidewalks, buildings lining both sides of the street.\nTraffic context: Traffic appears to be moving slowly, possibly due to congestion or stoplights."
+  },
+  {
+    "sample_id": "003baca5-aab2e274",
+    "teacher_reference": "Scene: Urban road with clear skies and greenery on both sides.\nRoad users: Car in middle-right, no other vehicles detected.\nSpatial relations: Two lanes visible, car positioned in the right lane.\nTraffic context: No traffic signs or lights visible; road appears clear for driving.",
+    "student_prediction": "Scene: Urban street with mixed vegetation on both sides.\nRoad users: Car in the middle-right of the image.\nSpatial relations: Two lanes of traffic, one-way direction, bordered by greenery and buildings.\nTraffic context: Clear road conditions, no immediate obstacles or vehicles obstructing the path."
+  },
+  {
+    "sample_id": "01ee7c33-667e3aa0",
+    "teacher_reference": "Scene: Suburban street with houses and trees.\nRoad users: Cars parked on both sides of the street.\nSpatial relations: Vehicles are in lanes, with some cars parked along the curb.\nTraffic context: No traffic lights or signs visible; vehicles appear stationary.",
+    "student_prediction": "Scene: Suburban residential street with parked cars on both sides.\nRoad users: Cars parked along the street.\nSpatial relations: Cars are parked in designated parking spaces, with some vehicles partially obstructing the view.\nTraffic context: No active traffic, calm environment."
+  },
+  {
+    "sample_id": "004ea016-0b1932a7",
+    "teacher_reference": "Scene: Multi-lane highway with vehicles in motion.\nRoad users: Cars on the road.\nSpatial relations: Vehicles are moving forward, with some cars closer to the camera than others.\nTraffic context: Light traffic flow, no congestion observed.",
+    "student_prediction": "Scene: Urban highway with multiple lanes and vehicles.\nRoad users: Cars and trucks on the road.\nSpatial relations: Vehicles are in various lanes, some are stopped at a red light.\nTraffic context: Traffic appears to be moving slowly due to congestion."
+  },
+  {
+    "sample_id": "00810e80-37641274",
+    "teacher_reference": "Scene: Industrial area with trucks and cars.\nRoad users: Cars and trucks.\nSpatial relations: Trucks parked on right, cars on left; vehicles are closely packed.\nTraffic context: Congested area, likely loading/unloading zone.",
+    "student_prediction": "Scene: Urban industrial area with parked trucks and cars.\nRoad users: Cars and trucks.\nSpatial relations: Trucks are parked on both sides of the street; cars are in the middle lane.\nTraffic context: Traffic appears to be stationary due to congestion."
+  },
+  {
+    "sample_id": "0094ffe5-596e38bd",
+    "teacher_reference": "Scene: Suburban residential street with multiple cars stopped at a traffic light.\nRoad users: Cars waiting at a traffic light.\nSpatial relations: Cars in various lanes, houses on both sides of the street.\nTraffic context: Traffic light is red, vehicles are stationary.",
+    "student_prediction": "Scene: Suburban residential street with parked cars on both sides.\nRoad users: Cars driving and parked along the street.\nSpatial relations: Cars are in various lanes, some are stopped at a red light.\nTraffic context: Traffic appears to be moving slowly due to congestion."
+  },
+  {
+    "sample_id": "00a1176f-5121b501",
+    "teacher_reference": "Scene: Urban street with multiple lanes and buildings on both sides.\nRoad users: Cars and pedestrians.\nSpatial relations: Cars are in the middle lanes, pedestrians are on the sidewalks.\nTraffic context: Green traffic lights indicate vehicles can proceed.",
+    "student_prediction": "Scene: Urban street with mixed traffic and pedestrians.\nRoad users: Cars, pedestrians.\nSpatial relations: Vehicles in lanes, pedestrians on sidewalks, trees lining both sides of the street.\nTraffic context: Green light for vehicles, pedestrian crossing signal present."
+  },
+  {
+    "sample_id": "01f2bc5a-5a845805",
+    "teacher_reference": "Scene: Urban street with multiple vehicles and pedestrians.\nRoad users: Cars, trucks, and pedestrians.\nSpatial relations: Vehicles are in lanes, pedestrians on sidewalks, and traffic lights are present.\nTraffic context: Traffic appears to be moving smoothly, with no immediate congestion.",
+    "student_prediction": "Scene: Suburban residential street with parked cars on both sides.\nRoad users: Cars and trucks stopped at a red light.\nSpatial relations: Vehicles are in lanes, with some cars parked along the curb.\nTraffic context: Traffic appears to be stationary due to a red light signal."
+  },
+  {
+    "sample_id": "00091078-c1d32eea",
+    "teacher_reference": "Scene: Urban street with snow on the ground and buildings lining both sides.\nRoad users: Cars and pedestrians.\nSpatial relations: Vehicles are moving in both directions, with some parked along the side. Pedestrians are walking near the sidewalk.\nTraffic context: Light traffic flow, no congestion observed.",
+    "student_prediction": "Scene: Urban street with snow on both sides.\nRoad users: Cars and pedestrians.\nSpatial relations: Vehicles in lanes, pedestrians near buildings.\nTraffic context: Traffic appears to be moving slowly due to congestion."
+  },
+  {
+    "sample_id": "004071a4-049b7b85",
+    "teacher_reference": "Scene: Urban street with parked cars on both sides.\nRoad users: Cars parked along the right side of the street.\nSpatial relations: Cars are parked parallel to the curb; buildings line both sides of the street.\nTraffic context: No active traffic, calm environment.",
+    "student_prediction": "Scene: Urban street with parked cars on both sides.\nRoad users: Cars parked along the street.\nSpatial relations: Cars are parked in designated parking spaces; a red brick building is on the right side of the image.\nTraffic context: No active traffic, calm environment."
+  },
+  {
+    "sample_id": "01a4933a-252e566a",
+    "teacher_reference": "Scene: Urban street with trees lining both sides.\nRoad users: Cars on the left side of the road.\nSpatial relations: Cars are in the middle-left of the image, trees are on both sides of the road.\nTraffic context: The road appears to be a two-lane street with no visible traffic signs or lights.",
+    "student_prediction": "Scene: Urban street with trees lining both sides.\nRoad users: Cars parked on the left side of the road.\nSpatial relations: Cars are parked near the curb, while the road curves to the right.\nTraffic context: No active traffic, calm environment."
+  }
+]

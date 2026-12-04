@@ -1,0 +1,12 @@
+
+# macOS and temporary files
+.DS_Store
+.virtual_documents/
+__pycache__/
+*.pyc
+
+# Downloaded Hugging Face model cache
+vlm_distillation/model_cache/
+
+# Redundant training backup
+vlm_distillation/student_training/cell13_optimized/cell13_optimized_backup.zip

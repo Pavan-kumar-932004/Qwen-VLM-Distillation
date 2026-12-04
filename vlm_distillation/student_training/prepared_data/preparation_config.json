@@ -1,0 +1,22 @@
+{
+  "created_utc": "2026-12-03T07:38:49.625615+00:00",
+  "teacher_model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "student_model": "Qwen/Qwen3-VL-2B-Instruct",
+  "teacher_layers": [
+    "7",
+    "14",
+    "21",
+    "28"
+  ],
+  "teacher_hidden_dimension": 3584,
+  "student_hidden_dimension": 2048,
+  "top_k": 64,
+  "total_samples": 500,
+  "training_samples": 450,
+  "validation_samples": 50,
+  "split_seed": 42,
+  "teacher_token_ids_reused_for_student": false,
+  "feature_storage": "Original teacher shards; referenced by path and row index",
+  "feature_alignment": "Teacher features retain their original sequence lengths. Student tokenization is performed independently.",
+  "teacher_cache_validation": "PASSED"
+}

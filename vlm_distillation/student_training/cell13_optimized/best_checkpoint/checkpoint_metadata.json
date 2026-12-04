@@ -1,0 +1,29 @@
+{
+  "experiment": "cell13_optimized_distillation",
+  "student_model": "Qwen/Qwen3-VL-2B-Instruct",
+  "teacher_model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "epoch": 2,
+  "optimizer_step": 226,
+  "feature_layers": [
+    7,
+    14,
+    21,
+    28
+  ],
+  "contrastive_temperature": 0.07,
+  "contrastive_weight": 0.2,
+  "adaptive_weights": {
+    "feature": 1.0,
+    "lm": 1.0
+  },
+  "validation": {
+    "lm_loss": 0.573203155696392,
+    "cosine_loss": 0.16501252472400665,
+    "contrastive_loss": 1.0240679609775543,
+    "feature_loss": 0.3698261207342148,
+    "baseline_comparable_loss": 0.22233284029364586,
+    "optimized_validation_loss": 0.42714643630385396,
+    "samples": 50,
+    "epoch": 2
+  }
+}
