@@ -71,41 +71,39 @@ Classes: person, bike, car, motor, bus, truck and traffic light.
 
 **Note:** These are YOLO11n detector results, not the distilled VLM's detection performance.
 
-## **7. Indicative Project Score**
-
-### Indicative Score Calculation
+### 7. Indicative Project Score
 
 Using parameter counts as a proxy for the model-size ratio:
 
-\[
+$$
 R = \frac{\text{Teacher Parameters}}{\text{Student Parameters}}
 = \frac{7}{1.230278656}
 \approx 5.689
-\]
+$$
 
 The score is calculated as:
 
-\[
+$$
 S = R \times (0.6 \times mAP + 0.4 \times BLEU)
-\]
+$$
 
 Substituting the measured values:
 
-\[
+$$
 S = 5.689 \times [0.6(0.212542) + 0.4(0.476695)]
-\]
+$$
 
-\[
+$$
 S = 5.689 \times [0.1275252 + 0.190678]
-\]
+$$
 
-\[
+$$
 S = 5.689 \times 0.3182032
-\]
+$$
 
-\[
+$$
 \boxed{S \approx 1.810}
-\]
+$$
 
 
 ## **8. Conclusion**
